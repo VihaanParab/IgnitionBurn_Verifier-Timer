@@ -45,10 +45,3 @@ graph TD
     Track --> S2
     S2 -->|"Flame Lost (A0 > 650)"| S3["[ STATE 03: COMPLETE ]<br/>Burnduration_ms = now - Burnstart_ms<br/>Display BurnTime & PeakRead"]
     S3 -->|"Reset / Next Run"| S1
-
-    🔬 Calibration Notes
-Inverted Analog Signal (A0): Stronger infrared radiation pulls A0 lower (down toward 0). Standby sits near 1008–1013, with the software threshold set at 650. Peak intensity is tracked with reading < peakreading.
-
-Digital Comparator (D0): The onboard blue potentiometer sets the hardware trip point for D0. On this module, idle reads 1 (HIGH) and flame detection pulls it to 0 (LOW).
-
-| Engineered, debugged, and deployed by Vihaan Parab.
